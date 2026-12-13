@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 190" width="430" height="190" role="img" aria-label="NewsFusion-TechnicalTask">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="190" rx="12" fill="#0d1321" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="5" height="190" rx="2" fill="#a78bfa"/>
+
+  <!-- Title & Badge -->
+  <text x="22" y="38" class="sans" font-size="17" font-weight="700" fill="#f8fafc">NewsFusion-TechnicalTask</text>
+  <rect x="362" y="21" width="46" height="22" rx="11" fill="#a78bfa" opacity="0.18"/>
+  <rect x="362" y="21" width="46" height="22" rx="11" fill="none" stroke="#a78bfa" stroke-width="1"/>
+  <text x="385.0" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#a78bfa">.NET</text>
+
+  <!-- Description -->
+  <text x="22" y="76" class="sans" font-size="13" fill="#cbd5e1">Clean Architecture .NET Web API for news management</text>
+  <text x="22" y="98" class="sans" font-size="13" fill="#94a3b8">InMemoryCache, SQLite EF Core &amp; unit/integration tests.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="126" x2="408" y2="126" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Tech Tags -->
+  <rect x="22" y="148" width="30" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="37.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">C#</text>
+  <rect x="60.4" y="148" width="45" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="82.8" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">.NET</text>
+  <rect x="113.19999999999999" y="148" width="66" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="146.4" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">EF Core</text>
+  <rect x="187.6" y="148" width="59" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="217.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">SQLite</text>
+  <rect x="254.8" y="148" width="52" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="280.8" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">xUnit</text>
+  
+</svg>

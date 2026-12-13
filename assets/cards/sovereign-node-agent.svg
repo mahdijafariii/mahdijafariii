@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 190" width="430" height="190" role="img" aria-label="sovereign-node-agent">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="190" rx="12" fill="#0d1321" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="5" height="190" rx="2" fill="#818cf8"/>
+
+  <!-- Title & Badge -->
+  <text x="22" y="38" class="sans" font-size="17" font-weight="700" fill="#f8fafc">sovereign-node-agent</text>
+  <rect x="310" y="21" width="98" height="22" rx="11" fill="#818cf8" opacity="0.18"/>
+  <rect x="310" y="21" width="98" height="22" rx="11" fill="none" stroke="#818cf8" stroke-width="1"/>
+  <text x="358.8" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#818cf8">DISTRIBUTED</text>
+
+  <!-- Description -->
+  <text x="22" y="76" class="sans" font-size="13" fill="#cbd5e1">Autonomous GPU inference node for distributed LLMs</text>
+  <text x="22" y="98" class="sans" font-size="13" fill="#94a3b8">4-tier GPU diagnostics, vLLM PagedAttention &amp; Ray mesh.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="126" x2="408" y2="126" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Tech Tags -->
+  <rect x="22" y="148" width="59" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="51.6" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Python</text>
+  <rect x="89.2" y="148" width="45" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="111.6" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">vLLM</text>
+  <rect x="142.0" y="148" width="38" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="160.8" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Ray</text>
+  <rect x="187.6" y="148" width="59" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="217.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Docker</text>
+  <rect x="254.8" y="148" width="81" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="295.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">WireGuard</text>
+  
+</svg>

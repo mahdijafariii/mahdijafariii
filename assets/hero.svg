@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Mehdi Jafari — Backend &amp; AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="22%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes dash { to { stroke-dashoffset: -40; } }
+      .orb { animation: float 5s ease-in-out infinite; }
+      .dot { animation: pulse 2.6s ease-in-out infinite; }
+      .flow { stroke-dasharray: 6 6; animation: dash 3s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Base -->
+  <rect width="900" height="240" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect width="900" height="240" rx="16" fill="url(#glow1)"/>
+  <rect width="900" height="240" rx="16" fill="url(#glow2)"/>
+  <rect x="40" y="0" width="820" height="2" fill="url(#accentLine)"/>
+
+  <!-- Left Content -->
+  <text x="56" y="64" class="mono" font-size="13" fill="#38bdf8" letter-spacing="2">MAHDI JAFARI  ·  ISFAHAN</text>
+
+  <text x="54" y="132" class="sans" font-size="72" font-weight="800" letter-spacing="10" fill="url(#nameGrad)">MEHDI</text>
+
+  <text x="56" y="168" class="sans" font-size="20" font-weight="600" fill="#f1f5f9">Backend &amp; AI Engineer</text>
+  <text x="56" y="196" class="mono" font-size="13" fill="#94a3b8">Go  ·  .NET  ·  vLLM  ·  AI Agents  ·  RAG Pipelines</text>
+
+  <!-- Right Artistic Geometric Mesh (Clean, no cluttered text) -->
+  <g transform="translate(655, 36)" class="orb">
+    <circle cx="95" cy="84" r="68" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="95" cy="84" r="44" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+    <polygon points="95,22 152,54 152,114 95,146 38,114 38,54" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.45" class="flow"/>
+    <line x1="95" y1="22" x2="95" y2="146" stroke="#818cf8" stroke-width="0.9" opacity="0.35"/>
+    <line x1="38" y1="54" x2="152" y2="114" stroke="#34d399" stroke-width="0.9" opacity="0.35"/>
+    <line x1="152" y1="54" x2="38" y2="114" stroke="#38bdf8" stroke-width="0.9" opacity="0.35"/>
+    <circle cx="95" cy="84" r="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="95" cy="84" r="4" fill="#34d399" class="dot"/>
+    <circle cx="95" cy="22" r="4" fill="#38bdf8"/>
+    <circle cx="152" cy="54" r="3.5" fill="#818cf8"/>
+    <circle cx="152" cy="114" r="3.5" fill="#34d399"/>
+    <circle cx="95" cy="146" r="4" fill="#38bdf8"/>
+    <circle cx="38" cy="114" r="3.5" fill="#818cf8"/>
+    <circle cx="38" cy="54" r="3.5" fill="#34d399"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 190" width="430" height="190" role="img" aria-label="shop-management">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="190" rx="12" fill="#0d1321" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="5" height="190" rx="2" fill="#fb7185"/>
+
+  <!-- Title & Badge -->
+  <text x="22" y="38" class="sans" font-size="17" font-weight="700" fill="#f8fafc">shop-management</text>
+  <rect x="340" y="21" width="68" height="22" rx="11" fill="#fb7185" opacity="0.18"/>
+  <rect x="340" y="21" width="68" height="22" rx="11" fill="none" stroke="#fb7185" stroke-width="1"/>
+  <text x="373.8" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#fb7185">BACKEND</text>
+
+  <!-- Description -->
+  <text x="22" y="76" class="sans" font-size="13" fill="#cbd5e1">Multi-vendor e-commerce backend platform</text>
+  <text x="22" y="98" class="sans" font-size="13" fill="#94a3b8">Role-based access, Redis caching &amp; Zarinpal payments.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="126" x2="408" y2="126" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Tech Tags -->
+  <rect x="22" y="148" width="102" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="73.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">ASP.NET Core</text>
+  <rect x="132.4" y="148" width="66" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="165.6" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">MongoDB</text>
+  <rect x="206.8" y="148" width="52" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="232.8" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Redis</text>
+  <rect x="266.8" y="148" width="74" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="303.6" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Zarinpal</text>
+  
+</svg>

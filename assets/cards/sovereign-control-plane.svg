@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 190" width="430" height="190" role="img" aria-label="sovereign-control-plane">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect width="430" height="190" rx="12" fill="#0d1321" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="5" height="190" rx="2" fill="#38bdf8"/>
+
+  <!-- Title & Badge -->
+  <text x="22" y="38" class="sans" font-size="17" font-weight="700" fill="#f8fafc">sovereign-control-plane</text>
+  <rect x="332" y="21" width="76" height="22" rx="11" fill="#38bdf8" opacity="0.18"/>
+  <rect x="332" y="21" width="76" height="22" rx="11" fill="none" stroke="#38bdf8" stroke-width="1"/>
+  <text x="370.0" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38bdf8">FEATURED</text>
+
+  <!-- Description -->
+  <text x="22" y="76" class="sans" font-size="13" fill="#cbd5e1">Enterprise self-hosted AI gateway &amp; semantic router</text>
+  <text x="22" y="98" class="sans" font-size="13" fill="#94a3b8">Sub-5ms intent routing, multi-tenant quotas &amp; Weaviate RAG.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="126" x2="408" y2="126" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Tech Tags -->
+  <rect x="22" y="148" width="59" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="51.6" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Python</text>
+  <rect x="89.2" y="148" width="66" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="122.4" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">FastAPI</text>
+  <rect x="163.60000000000002" y="148" width="74" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="200.4" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Weaviate</text>
+  <rect x="245.20000000000002" y="148" width="52" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="271.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Redis</text>
+  <rect x="305.20000000000005" y="148" width="88" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
+  <text x="349.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">PostgreSQL</text>
+  
+</svg>

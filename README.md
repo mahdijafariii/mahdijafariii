@@ -25,6 +25,13 @@ I enjoy building systems from the backend out: reliable production services in *
   <a href="https://github.com/mahdijafariii/shop-management"><img src="./assets/cards/shop-management.svg" width="49%" alt="Shop Management" /></a>
 </p>
 
+### Organizations &amp; Production Platforms
+
+<p align="center">
+  <a href="https://github.com/skinfast"><img src="./assets/cards/org-fastskin.svg" width="49%" alt="FastSkin — CS2 & TF2 Marketplace" /></a>
+  <a href="https://github.com/unico-team"><img src="./assets/cards/org-unico.svg" width="49%" alt="Unico — University of Isfahan Student Team" /></a>
+</p>
+
 <details>
 <summary><b>More projects &amp; experiments</b></summary>
 <br />

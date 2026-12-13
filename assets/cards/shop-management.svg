@@ -1,61 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="242" viewBox="0 0 420 242" role="img" aria-label="Shop Management">
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="196" viewBox="0 0 436 196" role="img" aria-label="Shop Management">
   <defs>
-    <clipPath id="win"><rect x="0.5" y="0.5" width="419" height="241" rx="12"/></clipPath>
-    <linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="404" y2="0">
-      <stop offset="0" stop-color="#fb7185"/>
-      <stop offset="1" stop-color="#f59e0b"/>
+    <clipPath id="win"><rect x="0.5" y="0.5" width="435" height="195" rx="12"/></clipPath>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
     </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
       @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes flow { to { stroke-dashoffset: -24; } }
-      @keyframes bar { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
-      .p { animation: pulse 2.2s ease-in-out infinite; }
-      .f { stroke-dasharray: 5 3; animation: flow 1.6s linear infinite; }
-      .bar { animation: bar 1.2s ease-out 1 both; }
+      @keyframes flow { to { stroke-dashoffset: -20; } }
+      .p { animation: pulse 2.4s ease-in-out infinite; }
+      .f { stroke-dasharray: 4 3; animation: flow 1.6s linear infinite; }
     </style>
   </defs>
   <g clip-path="url(#win)">
-    <rect width="420" height="242" fill="#0b0f14"/>
-    <rect width="420" height="32" fill="#121822"/>
-    <path d="M0 32.5H420" stroke="#2a3140"/>
-    <circle cx="19" cy="16" r="5" fill="#ff5f57"/>
-    <circle cx="35" cy="16" r="5" fill="#febc2e"/>
-    <circle cx="51" cy="16" r="5" fill="#28c840"/>
-    <text x="210" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">~/shop-management</text>
+    <rect width="436" height="196" fill="#070b14"/>
+    <rect x="0" y="0" width="436" height="2.5" fill="url(#accentBar)"/>
 
-    <!-- Visual Canvas -->
-    <rect x="16" y="44" width="388" height="124" rx="8" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
+    <!-- Corner Ticks -->
+    <path d="M 12 22 L 12 12 L 22 12" fill="none" stroke="#fb7185" stroke-width="1.1" opacity="0.6"/>
+    <path d="M 414 12 L 424 12 L 424 22" fill="none" stroke="#f59e0b" stroke-width="1.1" opacity="0.6"/>
+
+    <!-- Top Spec Header -->
+    <text x="22" y="29" class="mono" font-size="10.5" fill="#fb7185" letter-spacing="1.2">SPEC // 06</text>
+    <circle cx="348.6" cy="25" r="3.5" fill="#9B4F96"/>
+    <text x="418" y="29" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">C# / .NET</text>
+
+    <!-- Left Text Content -->
+    <text x="22" y="72" class="sans" font-size="17" font-weight="700" fill="#f1f5f9">Shop Management</text>
+    <text x="22" y="102" class="sans" font-size="12.5" fill="#cbd5e1">Multi-vendor e-commerce backend</text>
+    <text x="22" y="122" class="sans" font-size="12.5" fill="#94a3b8">with MongoDB, Redis &amp; Zarinpal.</text>
+
+    <!-- Bottom Highlight Line -->
+    <line x1="22" y1="152" x2="256" y2="152" stroke="#1e293b" stroke-width="1"/>
+    <text x="22" y="172" class="mono" font-size="10" fill="#64748b">github.com/mahdijafariii</text>
+
+    <!-- Right Blueprint Schematic Zone (x=270..418, y=38..184) -->
+    <rect x="270" y="38" width="148" height="146" rx="8" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
+    <g transform="translate(0, 6)">
+      
+      <rect x="284" y="36" width="120" height="24" rx="5" fill="#1f1624" stroke="#fb7185" stroke-width="1"/>
+      <text x="344" y="52" text-anchor="middle" class="mono" font-size="9" fill="#fecdd3">ASP.NET Core</text>
+      <path d="M318 60 L310 82" stroke="#ef4444" stroke-width="1.2" class="f"/>
+      <path d="M370 60 L378 82" stroke="#34d399" stroke-width="1.2" class="f"/>
+      <rect x="282" y="82" width="56" height="24" rx="4" fill="#261216" stroke="#ef4444" stroke-width="0.9"/>
+      <text x="310" y="98" text-anchor="middle" class="mono" font-size="8.5" fill="#fecaca">Redis</text>
+      <rect x="348" y="82" width="58" height="24" rx="4" fill="#0c2420" stroke="#34d399" stroke-width="0.9"/>
+      <text x="377" y="98" text-anchor="middle" class="mono" font-size="8.5" fill="#a7f3d0">Mongo</text>
+      <path d="M344 106 L344 124" stroke="#f59e0b" stroke-width="1.2" class="f"/>
+      <rect x="284" y="124" width="120" height="24" rx="5" fill="#21190f" stroke="#f59e0b" stroke-width="1"/>
+      <text x="344" y="140" text-anchor="middle" class="mono" font-size="9" fill="#fde68a">Zarinpal Pay</text>
+      <text x="344" y="166" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">Multi-Vendor RBAC</text>
     
-      <rect x="30" y="80" width="76" height="50" rx="6" fill="#1f1624" stroke="#fb7185" stroke-width="1.1"/>
-      <text x="68" y="102" text-anchor="middle" class="mono" font-size="10" fill="#fecdd3">.NET</text>
-      <text x="68" y="117" text-anchor="middle" class="mono" font-size="9" fill="#fb7185">Web API</text>
-
-      <path d="M106 94 L152 76" stroke="#fb7185" stroke-width="1.4" class="f"/>
-      <path d="M106 114 L152 132" stroke="#34d399" stroke-width="1.4" class="f"/>
-
-      <rect x="152" y="60" width="102" height="34" rx="6" fill="#2a1215" stroke="#ef4444" stroke-width="1"/>
-      <text x="203" y="81" text-anchor="middle" class="mono" font-size="10" fill="#fecaca">Redis Cache</text>
-
-      <rect x="152" y="114" width="102" height="34" rx="6" fill="#0d2823" stroke="#34d399" stroke-width="1"/>
-      <text x="203" y="135" text-anchor="middle" class="mono" font-size="10" fill="#a7f3d0">MongoDB</text>
-
-      <path d="M254 105 L292 105" stroke="#f59e0b" stroke-width="1.4" class="f"/>
-      <rect x="292" y="80" width="96" height="50" rx="6" fill="#241c10" stroke="#f59e0b" stroke-width="1.1"/>
-      <text x="340" y="102" text-anchor="middle" class="mono" font-size="10" fill="#fde68a">Zarinpal</text>
-      <text x="340" y="117" text-anchor="middle" class="mono" font-size="9" fill="#f59e0b">Checkout</text>
-    
-
-    <!-- Accent Progress Bar -->
-    <rect x="16" y="177" width="388" height="2" rx="1" fill="#1f2937"/>
-    <rect x="16" y="177" width="388" height="2" rx="1" fill="url(#pg)" class="bar" style="transform-origin:16px 0"/>
-
-    <!-- Footer Metadata -->
-    <text x="18" y="206" class="sans" font-size="14.5" font-weight="700" fill="#e6edf3">Shop Management</text>
-    <circle cx="328.0" cy="202" r="4" fill="#9B4F96"/>
-    <text x="402" y="206" text-anchor="end" class="mono" font-size="11" fill="#8b949e">C# / .NET</text>
-    <text x="18" y="226" class="sans" font-size="12" fill="#8b949e">Multi-vendor e-commerce API, Redis &amp; MongoDB</text>
+    </g>
   </g>
-  <rect x="0.5" y="0.5" width="419" height="241" rx="12" fill="none" stroke="#2a3140"/>
+  <rect x="0.5" y="0.5" width="435" height="195" rx="12" fill="none" stroke="#1e293b"/>
 </svg>

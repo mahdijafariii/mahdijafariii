@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="208" height="46" viewBox="0 0 208 46" role="img" aria-label="Gmail: mahdijm.bb@gmail.com">
-  <rect x="0.75" y="0.75" width="206.5" height="44.5" rx="9" fill="#0b0f14" stroke="#2a3140" stroke-width="1.2"/>
-  <rect x="10" y="11" width="3.5" height="24" rx="1.75" fill="#34d399"/>
-  <text x="22" y="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="600" fill="#34d399">Gmail</text>
-  <text x="22" y="36" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#e6edf3">mahdijm.bb@gmail.com</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="46" viewBox="0 0 208 46" role="img" aria-label="EMAIL: mahdijm.bb@gmail.com">
+  <rect x="0.5" y="0.5" width="207.0" height="45" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1.1"/>
+  <rect x="10" y="11" width="3" height="24" rx="1.5" fill="#34d399"/>
+  <text x="22" y="20" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#34d399">EMAIL</text>
+  <text x="22" y="36" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#e2e8f0">mahdijm.bb@gmail.com</text>
 </svg>

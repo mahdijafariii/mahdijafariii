@@ -1,70 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="242" viewBox="0 0 420 242" role="img" aria-label="Sovereign AI Control Plane">
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="196" viewBox="0 0 436 196" role="img" aria-label="Sovereign Control Plane">
   <defs>
-    <clipPath id="win"><rect x="0.5" y="0.5" width="419" height="241" rx="12"/></clipPath>
-    <linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="404" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#818cf8"/>
+    <clipPath id="win"><rect x="0.5" y="0.5" width="435" height="195" rx="12"/></clipPath>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
       @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes flow { to { stroke-dashoffset: -24; } }
-      @keyframes bar { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
-      .p { animation: pulse 2.2s ease-in-out infinite; }
-      .f { stroke-dasharray: 5 3; animation: flow 1.6s linear infinite; }
-      .bar { animation: bar 1.2s ease-out 1 both; }
+      @keyframes flow { to { stroke-dashoffset: -20; } }
+      .p { animation: pulse 2.4s ease-in-out infinite; }
+      .f { stroke-dasharray: 4 3; animation: flow 1.6s linear infinite; }
     </style>
   </defs>
   <g clip-path="url(#win)">
-    <rect width="420" height="242" fill="#0b0f14"/>
-    <rect width="420" height="32" fill="#121822"/>
-    <path d="M0 32.5H420" stroke="#2a3140"/>
-    <circle cx="19" cy="16" r="5" fill="#ff5f57"/>
-    <circle cx="35" cy="16" r="5" fill="#febc2e"/>
-    <circle cx="51" cy="16" r="5" fill="#28c840"/>
-    <text x="210" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">~/sovereign-control-plane</text>
+    <rect width="436" height="196" fill="#070b14"/>
+    <rect x="0" y="0" width="436" height="2.5" fill="url(#accentBar)"/>
 
-    <!-- Visual Canvas -->
-    <rect x="16" y="44" width="388" height="124" rx="8" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
+    <!-- Corner Ticks -->
+    <path d="M 12 22 L 12 12 L 22 12" fill="none" stroke="#38bdf8" stroke-width="1.1" opacity="0.6"/>
+    <path d="M 414 12 L 424 12 L 424 22" fill="none" stroke="#818cf8" stroke-width="1.1" opacity="0.6"/>
+
+    <!-- Top Spec Header -->
+    <text x="22" y="29" class="mono" font-size="10.5" fill="#38bdf8" letter-spacing="1.2">SPEC // 01</text>
+    <circle cx="368.4" cy="25" r="3.5" fill="#3572A5"/>
+    <text x="418" y="29" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">Python</text>
+
+    <!-- Left Text Content -->
+    <text x="22" y="72" class="sans" font-size="17" font-weight="700" fill="#f1f5f9">Sovereign Control Plane</text>
+    <text x="22" y="102" class="sans" font-size="12.5" fill="#cbd5e1">Air-gapped AI gateway &amp; sub-5ms</text>
+    <text x="22" y="122" class="sans" font-size="12.5" fill="#94a3b8">semantic router with Weaviate RAG.</text>
+
+    <!-- Bottom Highlight Line -->
+    <line x1="22" y1="152" x2="256" y2="152" stroke="#1e293b" stroke-width="1"/>
+    <text x="22" y="172" class="mono" font-size="10" fill="#64748b">github.com/mahdijafariii</text>
+
+    <!-- Right Blueprint Schematic Zone (x=270..418, y=38..184) -->
+    <rect x="270" y="38" width="148" height="146" rx="8" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
+    <g transform="translate(0, 6)">
+      
+      <rect x="284" y="36" width="120" height="24" rx="5" fill="#0f1b33" stroke="#38bdf8" stroke-width="1"/>
+      <text x="344" y="52" text-anchor="middle" class="mono" font-size="9.5" fill="#e0f2fe">AI Gateway</text>
+      <path d="M344 60 L344 76" stroke="#38bdf8" stroke-width="1.3" class="f"/>
+      <rect x="284" y="76" width="120" height="26" rx="5" fill="#171936" stroke="#818cf8" stroke-width="1"/>
+      <text x="344" y="93" text-anchor="middle" class="mono" font-size="9.5" fill="#e0e7ff">&lt;5ms Router</text>
+      <path d="M318 102 L308 122" stroke="#34d399" stroke-width="1.2" class="f"/>
+      <path d="M370 102 L380 122" stroke="#f59e0b" stroke-width="1.2" class="f"/>
+      <rect x="282" y="122" width="56" height="26" rx="4" fill="#0c2420" stroke="#34d399" stroke-width="0.9"/>
+      <text x="310" y="139" text-anchor="middle" class="mono" font-size="8.5" fill="#a7f3d0">RAG</text>
+      <rect x="348" y="122" width="58" height="26" rx="4" fill="#1f1910" stroke="#f59e0b" stroke-width="0.9"/>
+      <text x="377" y="139" text-anchor="middle" class="mono" font-size="8.5" fill="#fde68a">vLLM</text>
+      <text x="344" y="166" text-anchor="middle" class="mono p" font-size="8.5" fill="#34d399">● air-gapped mesh</text>
     
-      <rect x="30" y="70" width="84" height="72" rx="7" fill="#131c2e" stroke="#38bdf8" stroke-width="1.1"/>
-      <text x="72" y="99" text-anchor="middle" class="mono" font-size="10.5" fill="#e0f2fe">Gateway</text>
-      <text x="72" y="116" text-anchor="middle" class="mono" font-size="9.5" fill="#38bdf8">&lt;5ms</text>
-      <text x="72" y="131" text-anchor="middle" class="mono" font-size="9" fill="#64748b">RBAC</text>
-
-      <path d="M114 106 L154 106" stroke="#38bdf8" stroke-width="1.5" class="f"/>
-      <rect x="154" y="82" width="90" height="48" rx="7" fill="#171e36" stroke="#818cf8" stroke-width="1.2"/>
-      <text x="199" y="103" text-anchor="middle" class="mono" font-size="10" fill="#e0e7ff">Semantic</text>
-      <text x="199" y="118" text-anchor="middle" class="mono" font-size="10" fill="#a78bfa">Router</text>
-
-      <path d="M244 96 L284 70" stroke="#34d399" stroke-width="1.4" class="f"/>
-      <path d="M244 106 L284 106" stroke="#38bdf8" stroke-width="1.4" class="f"/>
-      <path d="M244 116 L284 142" stroke="#f59e0b" stroke-width="1.4" class="f"/>
-
-      <rect x="284" y="56" width="104" height="26" rx="5" fill="#0d2823" stroke="#34d399" stroke-width="1"/>
-      <text x="336" y="73" text-anchor="middle" class="mono" font-size="9.5" fill="#a7f3d0">Weaviate RAG</text>
-
-      <rect x="284" y="93" width="104" height="26" rx="5" fill="#131c2e" stroke="#38bdf8" stroke-width="1"/>
-      <text x="336" y="110" text-anchor="middle" class="mono" font-size="9.5" fill="#bae6fd">Qwen Coder</text>
-
-      <rect x="284" y="130" width="104" height="26" rx="5" fill="#231a12" stroke="#f59e0b" stroke-width="1"/>
-      <text x="336" y="147" text-anchor="middle" class="mono" font-size="9.5" fill="#fde68a">DeepSeek-R1</text>
-
-      <circle cx="134" cy="106" r="3" fill="#38bdf8">
-        <animate attributeName="cx" values="116;152" dur="1.4s" repeatCount="indefinite"/>
-      </circle>
-    
-
-    <!-- Accent Progress Bar -->
-    <rect x="16" y="177" width="388" height="2" rx="1" fill="#1f2937"/>
-    <rect x="16" y="177" width="388" height="2" rx="1" fill="url(#pg)" class="bar" style="transform-origin:16px 0"/>
-
-    <!-- Footer Metadata -->
-    <text x="18" y="206" class="sans" font-size="14.5" font-weight="700" fill="#e6edf3">Sovereign AI Control Plane</text>
-    <circle cx="349.0" cy="202" r="4" fill="#3572A5"/>
-    <text x="402" y="206" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Python</text>
-    <text x="18" y="226" class="sans" font-size="12" fill="#8b949e">Air-gapped AI gateway, sub-5ms router &amp; RAG</text>
+    </g>
   </g>
-  <rect x="0.5" y="0.5" width="419" height="241" rx="12" fill="none" stroke="#2a3140"/>
+  <rect x="0.5" y="0.5" width="435" height="195" rx="12" fill="none" stroke="#1e293b"/>
 </svg>

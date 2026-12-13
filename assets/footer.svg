@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="46" viewBox="0 0 880 46" role="img" aria-label="Footer">
-  <rect x="0.5" y="0.5" width="879" height="45" rx="10" fill="#0b0f14" stroke="#2a3140"/>
-  <text x="22" y="27" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#64748b">mehdi@isfahan:~$</text>
-  <text x="152" y="27" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#34d399">exit 0</text>
-  <text x="208" y="27" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#8b949e">·  AI Engineer  ·  Go · .NET · vLLM · Agents &amp; RAG</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="Footer">
+  <rect x="0.5" y="0.5" width="899" height="43" rx="10" fill="#060913" stroke="#1e293b"/>
+  <path d="M 12 18 L 12 10 L 20 10" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.6"/>
+  <path d="M 880 34 L 888 34 L 888 26" fill="none" stroke="#34d399" stroke-width="1" opacity="0.6"/>
+  <text x="450" y="26" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#94a3b8">MAHDI JAFARI  //  BACKEND &amp; AI ENGINEER  ·  ISFAHAN</text>
 </svg>

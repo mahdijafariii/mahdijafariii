@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="MEHDI materialized from noise. Mahdi Jafari, AI Engineer — Go, .NET, vLLM, AI Agents, RAG Pipelines." />
+  <img src="./assets/hero.svg" width="100%" alt="MEHDI — Mahdi Jafari, Backend & AI Engineer" />
 </p>
 
-Hey — I'm **Mahdi Jafari**, an **AI Engineer** and Computer Engineering student at the **University of Isfahan**.
+Hey — I'm **Mahdi Jafari**, a **Backend & AI Engineer** and Computer Engineering student at the **University of Isfahan**.
 
-I build production backend systems in **Go** and **.NET**, and spend most of my energy engineering end-to-end **AI pipelines** — working close to the inference and orchestration layer with **vLLM**, **AI Agents**, and **RAG** systems that hold up under real workloads.
+I enjoy building systems from the backend out: reliable production services in **Go** and **.NET**, and end-to-end **AI pipelines** around **vLLM**, **AI Agents**, and **RAG** that run fast and stay resilient under real workloads.
 
 <p align="center">
   <a href="https://t.me/mahdiijf"><img src="./assets/social/telegram.svg" height="44" alt="Telegram @mahdiijf" /></a>
@@ -17,8 +17,8 @@ I build production backend systems in **Go** and **.NET**, and spend most of my 
 ### Selected Projects
 
 <p align="center">
-  <a href="https://github.com/mahdijafariii/sovereign-control-plane"><img src="./assets/cards/sovereign-control-plane.svg" width="49%" alt="Sovereign AI Control Plane" /></a>
-  <a href="https://github.com/mahdijafariii/sovereign-node-agent"><img src="./assets/cards/sovereign-node-agent.svg" width="49%" alt="Sovereign AI Node Agent" /></a>
+  <a href="https://github.com/mahdijafariii/sovereign-control-plane"><img src="./assets/cards/sovereign-control-plane.svg" width="49%" alt="Sovereign Control Plane" /></a>
+  <a href="https://github.com/mahdijafariii/sovereign-node-agent"><img src="./assets/cards/sovereign-node-agent.svg" width="49%" alt="Sovereign Node Agent" /></a>
   <a href="https://github.com/mahdijafariii/RAG-Pipeline"><img src="./assets/cards/rag-pipeline.svg" width="49%" alt="Modular RAG Pipeline" /></a>
   <a href="https://github.com/mahdijafariii/iot-asset-tracker"><img src="./assets/cards/iot-asset-tracker.svg" width="49%" alt="IoT Asset Tracker" /></a>
   <a href="https://github.com/mahdijafariii/NewsFusion-TechnicalTask"><img src="./assets/cards/newsfusion.svg" width="49%" alt="NewsFusion API" /></a>
@@ -29,19 +29,21 @@ I build production backend systems in **Go** and **.NET**, and spend most of my 
 <summary><b>More projects &amp; experiments</b></summary>
 <br />
 
-- [**Iot-Lights**](https://github.com/mahdijafariii/Iot-Lights) — Python-based IoT lighting control &amp; automation
-- [**GPT-4-telegram-bot**](https://github.com/mahdijafariii/GPT-4-telegram-bot) — Node.js Telegram bot integrated with GPT-4
-- [**Sabzlearn-backend**](https://github.com/mahdijafariii/Sabzlearn-backend) — Express/Node.js LMS backend API
-- [**Social_media**](https://github.com/mahdijafariii/Social_media) — Full-stack social media platform
-- [**Data-analyze-Code_star**](https://github.com/mahdijafariii/Data-analyze-Code_star) — Data analysis project in C# (Code Star, Summer 2024)
-- [**Mafia-bot**](https://github.com/mahdijafariii/Mafia-bot) — Multiplayer Mafia game bot for Telegram
+- [**Iot-Lights**](https://github.com/mahdijafariii/Iot-Lights) — Natural-language IoT light controller bridging Telegram, GPT-4o-mini, and Arduino via Serial
+- [**GPT-4-telegram-bot**](https://github.com/mahdijafariii/GPT-4-telegram-bot) — Node.js Telegram bot with multi-model AI subscriptions, Redis, MySQL, and Zarinpal checkout
+- [**Sabzlearn-backend**](https://github.com/mahdijafariii/Sabzlearn-backend) — Express &amp; MongoDB REST API for an online learning platform
+- [**Social_media**](https://github.com/mahdijafariii/Social_media) — Full-stack social media platform with Node.js, MongoDB, EJS &amp; Swagger
+- [**Data-analyze-Code_star**](https://github.com/mahdijafariii/Data-analyze-Code_star) — Graph &amp; EAV data visualization platform (.NET + PostgreSQL + Angular)
+- [**Mafia-bot**](https://github.com/mahdijafariii/Mafia-bot) — Multiplayer Mafia game bot on Telegram using Telegraf, Redis &amp; MySQL
+- [**LicenseBot**](https://github.com/mahdijafariii/LicenseBot) — Telegram license sales bot with admin management, MySQL &amp; Redis
+- [**Blog**](https://github.com/mahdijafariii/Blog) — Express + MySQL blog API with JWT auth, SVG captcha &amp; role-based publishing
 
 </details>
 
 ---
 
 <p align="center">
-  <img src="./assets/neofetch.svg" width="100%" alt="Neofetch summary for Mahdi Jafari, AI Engineer" />
+  <img src="./assets/matrix.svg" width="100%" alt="Engineering Stack Matrix" />
 </p>
 
 ---
@@ -49,15 +51,15 @@ I build production backend systems in **Go** and **.NET**, and spend most of my 
 ### GitHub Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahdijafariii&show_icons=true&bg_color=0b0f14&border_color=2a3140&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahdijafariii&layout=compact&bg_color=0b0f14&border_color=2a3140&title_color=38bdf8&text_color=cbd5e1" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mahdijafariii&show_icons=true&bg_color=060913&border_color=1e293b&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahdijafariii&layout=compact&bg_color=060913&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1" height="165" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahdijafariii&background=0b0f14&border=2a3140&stroke=2a3140&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahdijafariii&background=060913&border=1e293b&stroke=1e293b&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" alt="GitHub Streak" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="mehdi@isfahan:~$ exit 0" />
+  <img src="./assets/footer.svg" width="100%" alt="Mahdi Jafari — Backend & AI Engineer" />
 </p>

@@ -1,59 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="242" viewBox="0 0 420 242" role="img" aria-label="IoT Asset Tracker">
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="196" viewBox="0 0 436 196" role="img" aria-label="IoT Asset Tracker">
   <defs>
-    <clipPath id="win"><rect x="0.5" y="0.5" width="419" height="241" rx="12"/></clipPath>
-    <linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="404" y2="0">
-      <stop offset="0" stop-color="#f59e0b"/>
-      <stop offset="1" stop-color="#38bdf8"/>
+    <clipPath id="win"><rect x="0.5" y="0.5" width="435" height="195" rx="12"/></clipPath>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
       @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes flow { to { stroke-dashoffset: -24; } }
-      @keyframes bar { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
-      .p { animation: pulse 2.2s ease-in-out infinite; }
-      .f { stroke-dasharray: 5 3; animation: flow 1.6s linear infinite; }
-      .bar { animation: bar 1.2s ease-out 1 both; }
+      @keyframes flow { to { stroke-dashoffset: -20; } }
+      .p { animation: pulse 2.4s ease-in-out infinite; }
+      .f { stroke-dasharray: 4 3; animation: flow 1.6s linear infinite; }
     </style>
   </defs>
   <g clip-path="url(#win)">
-    <rect width="420" height="242" fill="#0b0f14"/>
-    <rect width="420" height="32" fill="#121822"/>
-    <path d="M0 32.5H420" stroke="#2a3140"/>
-    <circle cx="19" cy="16" r="5" fill="#ff5f57"/>
-    <circle cx="35" cy="16" r="5" fill="#febc2e"/>
-    <circle cx="51" cy="16" r="5" fill="#28c840"/>
-    <text x="210" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">~/iot-asset-tracker</text>
+    <rect width="436" height="196" fill="#070b14"/>
+    <rect x="0" y="0" width="436" height="2.5" fill="url(#accentBar)"/>
 
-    <!-- Visual Canvas -->
-    <rect x="16" y="44" width="388" height="124" rx="8" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
-    
-      <circle cx="88" cy="106" r="14" fill="none" stroke="#f59e0b" stroke-width="1.2">
-        <animate attributeName="r" values="8;42" dur="2.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.9;0" dur="2.4s" repeatCount="indefinite"/>
+    <!-- Corner Ticks -->
+    <path d="M 12 22 L 12 12 L 22 12" fill="none" stroke="#f59e0b" stroke-width="1.1" opacity="0.6"/>
+    <path d="M 414 12 L 424 12 L 424 22" fill="none" stroke="#38bdf8" stroke-width="1.1" opacity="0.6"/>
+
+    <!-- Top Spec Header -->
+    <text x="22" y="29" class="mono" font-size="10.5" fill="#f59e0b" letter-spacing="1.2">SPEC // 04</text>
+    <circle cx="355.2" cy="25" r="3.5" fill="#f59e0b"/>
+    <text x="418" y="29" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">C++ / JS</text>
+
+    <!-- Left Text Content -->
+    <text x="22" y="72" class="sans" font-size="17" font-weight="700" fill="#f1f5f9">IoT Asset Tracker</text>
+    <text x="22" y="102" class="sans" font-size="12.5" fill="#cbd5e1">Motion-triggered ESP8266 GNSS node</text>
+    <text x="22" y="122" class="sans" font-size="12.5" fill="#94a3b8">with live Node.js &amp; MQTT map.</text>
+
+    <!-- Bottom Highlight Line -->
+    <line x1="22" y1="152" x2="256" y2="152" stroke="#1e293b" stroke-width="1"/>
+    <text x="22" y="172" class="mono" font-size="10" fill="#64748b">github.com/mahdijafariii</text>
+
+    <!-- Right Blueprint Schematic Zone (x=270..418, y=38..184) -->
+    <rect x="270" y="38" width="148" height="146" rx="8" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
+    <g transform="translate(0, 6)">
+      
+      <circle cx="344" cy="74" r="10" fill="none" stroke="#f59e0b" stroke-width="1.2">
+        <animate attributeName="r" values="8;34" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0" dur="2.2s" repeatCount="indefinite"/>
       </circle>
-      <line x1="48" y1="106" x2="128" y2="106" stroke="#1e293b" stroke-width="0.9"/>
-      <line x1="88" y1="66" x2="88" y2="146" stroke="#1e293b" stroke-width="0.9"/>
-      <circle cx="88" cy="106" r="32" fill="none" stroke="#1e293b" stroke-width="1.2"/>
-      <circle cx="88" cy="106" r="18" fill="none" stroke="#334155" stroke-width="1"/>
-      <circle cx="88" cy="106" r="5" fill="#f59e0b" class="p"/>
-
-      <text x="156" y="70" class="mono" font-size="10" fill="#f59e0b">TELEMETRY // MQTT</text>
-      <polyline points="156,102 182,102 192,76 202,122 212,92 222,102 260,102 272,84 282,114 292,102 382,102"
-                fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round"/>
-      <text x="156" y="138" class="mono" font-size="9.5" fill="#cbd5e1">GNSS: FIX  ·  MPU6050: Δ &gt; 0.12g</text>
-      <text x="156" y="155" class="mono" font-size="9.5" fill="#34d399">ESP8266 RTC Deep-Sleep → SIM7070G</text>
+      <circle cx="344" cy="74" r="24" fill="none" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="344" cy="74" r="4" fill="#f59e0b" class="p"/>
+      <polyline points="284,132 304,132 312,114 320,146 328,124 336,132 366,132 374,118 382,140 390,132 404,132"
+                fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="344" y="165" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">SIM7070G · MQTT · WS</text>
     
-
-    <!-- Accent Progress Bar -->
-    <rect x="16" y="177" width="388" height="2" rx="1" fill="#1f2937"/>
-    <rect x="16" y="177" width="388" height="2" rx="1" fill="url(#pg)" class="bar" style="transform-origin:16px 0"/>
-
-    <!-- Footer Metadata -->
-    <text x="18" y="206" class="sans" font-size="14.5" font-weight="700" fill="#e6edf3">IoT Asset Tracker</text>
-    <circle cx="335.0" cy="202" r="4" fill="#f59e0b"/>
-    <text x="402" y="206" text-anchor="end" class="mono" font-size="11" fill="#8b949e">C++ / JS</text>
-    <text x="18" y="226" class="sans" font-size="12" fill="#8b949e">ESP8266 + SIM7070G GPS node &amp; live MQTT map</text>
+    </g>
   </g>
-  <rect x="0.5" y="0.5" width="419" height="241" rx="12" fill="none" stroke="#2a3140"/>
+  <rect x="0.5" y="0.5" width="435" height="195" rx="12" fill="none" stroke="#1e293b"/>
 </svg>

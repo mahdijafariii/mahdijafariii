@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-label="Engineering Stack Matrix">
+  <defs>
+    <clipPath id="win"><rect x="0.5" y="0.5" width="899" height="195" rx="14"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#win)">
+    <rect width="900" height="196" fill="#060913"/>
+
+    <!-- Column 1: Backend -->
+    <rect x="18" y="18" width="276" height="126" rx="10" fill="#0b1120" stroke="#1e293b"/>
+    <rect x="18" y="18" width="276" height="2.5" fill="#38bdf8"/>
+    <text x="34" y="44" class="mono" font-size="10.5" fill="#38bdf8">01 // BACKEND ENGINEERING</text>
+    <text x="34" y="72" class="sans" font-size="14" font-weight="700" fill="#f1f5f9">Go &amp; .NET Services</text>
+    <text x="34" y="97" class="mono" font-size="11.5" fill="#cbd5e1">Go (Production) · C# / .NET</text>
+    <text x="34" y="117" class="mono" font-size="11.5" fill="#94a3b8">FastAPI · Node.js · Clean Arch</text>
+
+    <!-- Column 2: AI & Pipelines -->
+    <rect x="312" y="18" width="276" height="126" rx="10" fill="#0b1120" stroke="#1e293b"/>
+    <rect x="312" y="18" width="276" height="2.5" fill="#818cf8"/>
+    <text x="328" y="44" class="mono" font-size="10.5" fill="#818cf8">02 // AI &amp; PIPELINES</text>
+    <text x="328" y="72" class="sans" font-size="14" font-weight="700" fill="#f1f5f9">Inference, Agents &amp; RAG</text>
+    <text x="328" y="97" class="mono" font-size="11.5" fill="#cbd5e1">vLLM · Ray · AI Agents · RAG</text>
+    <text x="328" y="117" class="mono" font-size="11.5" fill="#94a3b8">LiteLLM · LangChain · FAISS</text>
+
+    <!-- Column 3: Data & Infra -->
+    <rect x="606" y="18" width="276" height="126" rx="10" fill="#0b1120" stroke="#1e293b"/>
+    <rect x="606" y="18" width="276" height="2.5" fill="#34d399"/>
+    <text x="622" y="44" class="mono" font-size="10.5" fill="#34d399">03 // DATA &amp; INFRASTRUCTURE</text>
+    <text x="622" y="72" class="sans" font-size="14" font-weight="700" fill="#f1f5f9">Storage, Mesh &amp; Edge</text>
+    <text x="622" y="97" class="mono" font-size="11" fill="#cbd5e1">PostgreSQL · Redis · Weaviate</text>
+    <text x="622" y="117" class="mono" font-size="11" fill="#94a3b8">MongoDB · Docker · WireGuard</text>
+
+    <!-- Bottom Telemetry Bar -->
+    <rect x="18" y="156" width="864" height="26" rx="6" fill="#0b1120" stroke="#1e293b"/>
+    <text x="36" y="173" class="mono" font-size="11" fill="#94a3b8">BASE: <tspan fill="#e2e8f0">University of Isfahan</tspan>   ·   REPOS: <tspan fill="#38bdf8">21</tspan>   ·   STARS: <tspan fill="#34d399">27</tspan>   ·   FOLLOWERS: <tspan fill="#a78bfa">17</tspan></text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="195" rx="14" fill="none" stroke="#1e293b"/>
+</svg>

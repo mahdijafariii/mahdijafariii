@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Mehdi Jafari — Backend & AI Engineer (Go, .NET, vLLM, AI Agents, RAG Pipelines)" />
+  <img src="./assets/hero.svg" width="100%" alt="MEHDI materialized from noise. Mahdi Jafari, AI Engineer — Go, .NET, vLLM, AI Agents, RAG Pipelines." />
 </p>
 
-Hey there — I'm **Mehdi Jafari**, a **Backend & AI Engineer** and Computer Engineering student at the **University of Isfahan**.
+Hey — I'm **Mahdi Jafari**, an **AI Engineer** and Computer Engineering student at the **University of Isfahan**.
 
-I spend most of my time building production backend services in **Go** and **.NET**, and designing end-to-end **AI pipelines**. I especially enjoy working close to the infrastructure layer of AI — running distributed inference with **vLLM**, building **AI Agents**, and engineering reliable **RAG** systems that actually hold up in practice.
+I build production backend systems in **Go** and **.NET**, and spend most of my energy engineering end-to-end **AI pipelines** — working close to the inference and orchestration layer with **vLLM**, **AI Agents**, and **RAG** systems that hold up under real workloads.
 
 <p align="center">
-  <a href="https://t.me/mahdiijf"><img src="https://img.shields.io/badge/Telegram-@mahdiijf-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://instagram.com/mahdii.jf"><img src="https://img.shields.io/badge/Instagram-@mahdii.jf-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:mahdijm.bb@gmail.com"><img src="https://img.shields.io/badge/Gmail-mahdijm.bb@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://t.me/mahdiijf"><img src="./assets/social/telegram.svg" height="44" alt="Telegram @mahdiijf" /></a>
+  <a href="https://instagram.com/mahdii.jf"><img src="./assets/social/instagram.svg" height="44" alt="Instagram @mahdii.jf" /></a>
+  <a href="mailto:mahdijm.bb@gmail.com"><img src="./assets/social/gmail.svg" height="44" alt="Gmail mahdijm.bb@gmail.com" /></a>
 </p>
 
 ---
@@ -19,7 +19,7 @@ I spend most of my time building production backend services in **Go** and **.NE
 <p align="center">
   <a href="https://github.com/mahdijafariii/sovereign-control-plane"><img src="./assets/cards/sovereign-control-plane.svg" width="49%" alt="Sovereign AI Control Plane" /></a>
   <a href="https://github.com/mahdijafariii/sovereign-node-agent"><img src="./assets/cards/sovereign-node-agent.svg" width="49%" alt="Sovereign AI Node Agent" /></a>
-  <a href="https://github.com/mahdijafariii/RAG-Pipeline"><img src="./assets/cards/rag-pipeline.svg" width="49%" alt="RAG Pipeline" /></a>
+  <a href="https://github.com/mahdijafariii/RAG-Pipeline"><img src="./assets/cards/rag-pipeline.svg" width="49%" alt="Modular RAG Pipeline" /></a>
   <a href="https://github.com/mahdijafariii/iot-asset-tracker"><img src="./assets/cards/iot-asset-tracker.svg" width="49%" alt="IoT Asset Tracker" /></a>
   <a href="https://github.com/mahdijafariii/NewsFusion-TechnicalTask"><img src="./assets/cards/newsfusion.svg" width="49%" alt="NewsFusion API" /></a>
   <a href="https://github.com/mahdijafariii/shop-management"><img src="./assets/cards/shop-management.svg" width="49%" alt="Shop Management" /></a>
@@ -40,29 +40,24 @@ I spend most of my time building production backend services in **Go** and **.NE
 
 ---
 
-### Tech Stack
-
-<table>
-  <tr><th align="left" scope="row">Backend</th><td><code>Go (Golang)</code> <code>C# / .NET</code> <code>ASP.NET Core</code> <code>FastAPI</code> <code>Node.js</code> <code>Express</code></td></tr>
-  <tr><th align="left" scope="row">AI &amp; Pipelines</th><td><code>vLLM</code> <code>AI Agents</code> <code>RAG</code> <code>Ray</code> <code>LiteLLM</code> <code>LangChain</code> <code>FAISS</code> <code>Weaviate</code></td></tr>
-  <tr><th align="left" scope="row">Data &amp; Cache</th><td><code>PostgreSQL</code> <code>Redis</code> <code>MongoDB</code> <code>SQLite</code></td></tr>
-  <tr><th align="left" scope="row">Infra &amp; IoT</th><td><code>Docker</code> <code>WireGuard</code> <code>MQTT</code> <code>ESP8266</code> <code>SIM7070G</code> <code>Linux</code></td></tr>
-</table>
+<p align="center">
+  <img src="./assets/neofetch.svg" width="100%" alt="Neofetch summary for Mahdi Jafari, AI Engineer" />
+</p>
 
 ---
 
 ### GitHub Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahdijafariii&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahdijafariii&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mahdijafariii&show_icons=true&bg_color=0b0f14&border_color=2a3140&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahdijafariii&layout=compact&bg_color=0b0f14&border_color=2a3140&title_color=38bdf8&text_color=cbd5e1" height="165" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahdijafariii&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahdijafariii&background=0b0f14&border=2a3140&stroke=2a3140&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" alt="GitHub Streak" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Built with Go, .NET & AI" />
+  <img src="./assets/footer.svg" width="100%" alt="mehdi@isfahan:~$ exit 0" />
 </p>

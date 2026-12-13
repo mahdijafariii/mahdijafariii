@@ -1,36 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 190" width="430" height="190" role="img" aria-label="sovereign-node-agent">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="242" viewBox="0 0 420 242" role="img" aria-label="Sovereign AI Node Agent">
   <defs>
+    <clipPath id="win"><rect x="0.5" y="0.5" width="419" height="241" rx="12"/></clipPath>
+    <linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="404" y2="0">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
     <style>
-      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes flow { to { stroke-dashoffset: -24; } }
+      @keyframes bar { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+      .p { animation: pulse 2.2s ease-in-out infinite; }
+      .f { stroke-dasharray: 5 3; animation: flow 1.6s linear infinite; }
+      .bar { animation: bar 1.2s ease-out 1 both; }
     </style>
   </defs>
-  <rect width="430" height="190" rx="12" fill="#0d1321" stroke="#1e293b" stroke-width="1.5"/>
-  <rect x="0" y="0" width="5" height="190" rx="2" fill="#818cf8"/>
+  <g clip-path="url(#win)">
+    <rect width="420" height="242" fill="#0b0f14"/>
+    <rect width="420" height="32" fill="#121822"/>
+    <path d="M0 32.5H420" stroke="#2a3140"/>
+    <circle cx="19" cy="16" r="5" fill="#ff5f57"/>
+    <circle cx="35" cy="16" r="5" fill="#febc2e"/>
+    <circle cx="51" cy="16" r="5" fill="#28c840"/>
+    <text x="210" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">~/sovereign-node-agent</text>
 
-  <!-- Title & Badge -->
-  <text x="22" y="38" class="sans" font-size="17" font-weight="700" fill="#f8fafc">sovereign-node-agent</text>
-  <rect x="310" y="21" width="98" height="22" rx="11" fill="#818cf8" opacity="0.18"/>
-  <rect x="310" y="21" width="98" height="22" rx="11" fill="none" stroke="#818cf8" stroke-width="1"/>
-  <text x="358.8" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#818cf8">DISTRIBUTED</text>
+    <!-- Visual Canvas -->
+    <rect x="16" y="44" width="388" height="124" rx="8" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
+    
+      <text x="32" y="66" class="mono" font-size="10" fill="#818cf8">GPU SILICON DIAGNOSTICS</text>
+      <rect x="32" y="76" width="168" height="12" rx="4" fill="#1e293b"/>
+      <rect x="32" y="76" width="140" height="12" rx="4" fill="#38bdf8"/>
+      <text x="208" y="86" class="mono" font-size="9.5" fill="#94a3b8">VRAM 83%</text>
 
-  <!-- Description -->
-  <text x="22" y="76" class="sans" font-size="13" fill="#cbd5e1">Autonomous GPU inference node for distributed LLMs</text>
-  <text x="22" y="98" class="sans" font-size="13" fill="#94a3b8">4-tier GPU diagnostics, vLLM PagedAttention &amp; Ray mesh.</text>
+      <rect x="32" y="98" width="168" height="12" rx="4" fill="#1e293b"/>
+      <rect x="32" y="98" width="154" height="12" rx="4" fill="#34d399"/>
+      <text x="208" y="108" class="mono" font-size="9.5" fill="#94a3b8">PagedAttn</text>
 
-  <!-- Divider -->
-  <line x1="22" y1="126" x2="408" y2="126" stroke="#1e293b" stroke-width="1"/>
+      <rect x="32" y="120" width="168" height="12" rx="4" fill="#1e293b"/>
+      <rect x="32" y="120" width="122" height="12" rx="4" fill="#a78bfa"/>
+      <text x="208" y="130" class="mono" font-size="9.5" fill="#94a3b8">Ray Mesh</text>
 
-  <!-- Tech Tags -->
-  <rect x="22" y="148" width="59" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
-  <text x="51.6" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Python</text>
-  <rect x="89.2" y="148" width="45" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
-  <text x="111.6" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">vLLM</text>
-  <rect x="142.0" y="148" width="38" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
-  <text x="160.8" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Ray</text>
-  <rect x="187.6" y="148" width="59" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
-  <text x="217.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Docker</text>
-  <rect x="254.8" y="148" width="81" height="22" rx="5" fill="#1e293b" stroke="#334155" stroke-width="0.8"/>
-  <text x="295.2" y="162.5" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">WireGuard</text>
-  
+      <text x="32" y="153" class="mono p" font-size="9.5" fill="#34d399">● heartbeat OK · WireGuard mesh</text>
+
+      <circle cx="336" cy="106" r="38" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+      <circle cx="336" cy="106" r="24" fill="none" stroke="#818cf8" stroke-width="1.2" class="f"/>
+      <circle cx="336" cy="106" r="8" fill="#34d399" class="p"/>
+      <circle cx="336" cy="68" r="4.5" fill="#38bdf8"/>
+      <circle cx="370" cy="124" r="4.5" fill="#a78bfa"/>
+      <circle cx="302" cy="124" r="4.5" fill="#34d399"/>
+    
+
+    <!-- Accent Progress Bar -->
+    <rect x="16" y="177" width="388" height="2" rx="1" fill="#1f2937"/>
+    <rect x="16" y="177" width="388" height="2" rx="1" fill="url(#pg)" class="bar" style="transform-origin:16px 0"/>
+
+    <!-- Footer Metadata -->
+    <text x="18" y="206" class="sans" font-size="14.5" font-weight="700" fill="#e6edf3">Sovereign AI Node Agent</text>
+    <circle cx="349.0" cy="202" r="4" fill="#3572A5"/>
+    <text x="402" y="206" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Python</text>
+    <text x="18" y="226" class="sans" font-size="12" fill="#8b949e">Autonomous vLLM + Ray distributed GPU worker</text>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="241" rx="12" fill="none" stroke="#2a3140"/>
 </svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="316" viewBox="0 0 880 316" role="img" aria-label="Neofetch summary for Mahdi Jafari, AI Engineer">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+    @keyframes l1{0%,5%{opacity:0}14%,100%{opacity:1}}.l1{animation:l1 1.8s ease-out 1 both}@keyframes l2{0%,10%{opacity:0}19%,100%{opacity:1}}.l2{animation:l2 1.8s ease-out 1 both}@keyframes l3{0%,15%{opacity:0}24%,100%{opacity:1}}.l3{animation:l3 1.8s ease-out 1 both}@keyframes l4{0%,20%{opacity:0}29%,100%{opacity:1}}.l4{animation:l4 1.8s ease-out 1 both}@keyframes l5{0%,25%{opacity:0}34%,100%{opacity:1}}.l5{animation:l5 1.8s ease-out 1 both}@keyframes l6{0%,30%{opacity:0}39%,100%{opacity:1}}.l6{animation:l6 1.8s ease-out 1 both}@keyframes l7{0%,35%{opacity:0}44%,100%{opacity:1}}.l7{animation:l7 1.8s ease-out 1 both}@keyframes l8{0%,40%{opacity:0}49%,100%{opacity:1}}.l8{animation:l8 1.8s ease-out 1 both}
+    @media (prefers-reduced-motion:reduce){ *{animation:none!important} }
+  </style>
+  <defs>
+    <clipPath id="win"><rect x="0.5" y="0.5" width="879" height="315" rx="12"/></clipPath>
+    <linearGradient id="ng" gradientUnits="userSpaceOnUse" x1="46" y1="90" x2="270" y2="270">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#win)">
+    <rect width="880" height="316" fill="#0b0f14"/>
+    <rect width="880" height="34" fill="#121822"/>
+    <path d="M0 34.5H880" stroke="#2a3140"/>
+    <circle cx="20" cy="17" r="5.5" fill="#ff5f57"/>
+    <circle cx="38" cy="17" r="5.5" fill="#febc2e"/>
+    <circle cx="56" cy="17" r="5.5" fill="#28c840"/>
+    <text x="440" y="21" font-size="12" fill="#8b949e" text-anchor="middle">~/mehdi  -  neofetch</text>
+
+    <text x="36" y="66" font-size="13.5" fill="#34d399">$ </text>
+    <text x="54" y="66" font-size="13.5" fill="#e6edf3">neofetch --profile</text>
+
+    <text x="46" y="104" font-size="14" fill="url(#ng)">   ▄▄▄▄▄▄▄      ▄▄▄▄▄▄▄   </text>
+    <text x="46" y="122" font-size="14" fill="url(#ng)">   ████████    ████████   </text>
+    <text x="46" y="140" font-size="14" fill="url(#ng)">   █████████  █████████   </text>
+    <text x="46" y="158" font-size="14" fill="url(#ng)">   ████ ██████████ ████   </text>
+    <text x="46" y="176" font-size="14" fill="url(#ng)">   ████  ████████  ████   </text>
+    <text x="46" y="194" font-size="14" fill="url(#ng)">   ████   ██████   ████   </text>
+    <text x="46" y="212" font-size="14" fill="url(#ng)">   ████    ████    ████   </text>
+    <text x="46" y="230" font-size="14" fill="url(#ng)">   ████            ████   </text>
+    <text x="46" y="248" font-size="14" fill="url(#ng)">   ████            ████   </text>
+    <text x="46" y="266" font-size="14" fill="url(#ng)">   ▀▀▀▀            ▀▀▀▀   </text>
+    
+
+    <g class="l1">
+      <text x="326" y="84" font-size="14" font-weight="700" fill="#34d399">mehdi</text>
+      <text x="374" y="84" font-size="14" fill="#8b949e">@</text>
+      <text x="386" y="84" font-size="14" font-weight="700" fill="#a78bfa">isfahan</text>
+      <path d="M326 93H832" stroke="#2a3140"/>
+    </g>
+
+    <g class="l1"><text x="326" y="112" font-size="13" font-weight="700" fill="#38bdf8">Role    </text><text x="411" y="112" font-size="13" fill="#cbd5e1">: AI Engineer</text></g>
+    <g class="l2"><text x="326" y="136" font-size="13" font-weight="700" fill="#38bdf8">Backend </text><text x="411" y="136" font-size="13" fill="#cbd5e1">: Go (Production) · C# / .NET · FastAPI · Node.js</text></g>
+    <g class="l3"><text x="326" y="160" font-size="13" font-weight="700" fill="#38bdf8">AI Stack</text><text x="411" y="160" font-size="13" fill="#cbd5e1">: vLLM · AI Agents · RAG · Ray · FAISS · Weaviate</text></g>
+    <g class="l4"><text x="326" y="184" font-size="13" font-weight="700" fill="#38bdf8">Infra   </text><text x="411" y="184" font-size="13" fill="#cbd5e1">: Docker · WireGuard · Redis · PostgreSQL · MongoDB</text></g>
+    <g class="l5"><text x="326" y="208" font-size="13" font-weight="700" fill="#38bdf8">Base    </text><text x="411" y="208" font-size="13" fill="#cbd5e1">: University of Isfahan · Computer Engineering</text></g>
+    <g class="l6"><text x="326" y="232" font-size="13" font-weight="700" fill="#38bdf8">GitHub  </text><text x="411" y="232" font-size="13" fill="#cbd5e1">: 21 public repos · 27 stars · 17 followers</text></g>
+    <g class="l7"><text x="326" y="256" font-size="13" font-weight="700" fill="#38bdf8">Focus   </text><text x="411" y="256" font-size="13" fill="#cbd5e1">: Distributed inference &amp; resilient AI pipelines</text></g>
+    
+
+    <g class="l8">
+      <rect x="326" y="274" width="24" height="12" rx="2" fill="#1e293b"/>
+      <rect x="354" y="274" width="24" height="12" rx="2" fill="#ff5f57"/>
+      <rect x="382" y="274" width="24" height="12" rx="2" fill="#34d399"/>
+      <rect x="410" y="274" width="24" height="12" rx="2" fill="#f59e0b"/>
+      <rect x="438" y="274" width="24" height="12" rx="2" fill="#38bdf8"/>
+      <rect x="466" y="274" width="24" height="12" rx="2" fill="#a78bfa"/>
+      <rect x="494" y="274" width="24" height="12" rx="2" fill="#2dd4bf"/>
+      <rect x="522" y="274" width="24" height="12" rx="2" fill="#e6edf3"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="315" rx="12" fill="none" stroke="#2a3140"/>
+</svg>

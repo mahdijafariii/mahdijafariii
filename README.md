@@ -28,8 +28,8 @@ I enjoy building systems from the backend out: reliable production services in *
 ### Organizations &amp; Production Platforms
 
 <p align="center">
-  <a href="https://github.com/skinfast"><img src="./assets/cards/org-fastskin.svg" width="49%" alt="FastSkin — CS2 & TF2 Marketplace" /></a>
-  <a href="https://github.com/unico-team"><img src="./assets/cards/org-unico.svg" width="49%" alt="Unico — University of Isfahan Student Team" /></a>
+  <a href="https://fastskin.ir"><img src="./assets/cards/org-fastskin.svg" width="49%" alt="FastSkin — CS2 & TF2 Marketplace" /></a>
+  <a href="https://uni-co.ir"><img src="./assets/cards/org-unico.svg" width="49%" alt="Unico — University of Isfahan Student Team" /></a>
 </p>
 
 <details>
@@ -58,11 +58,7 @@ I enjoy building systems from the backend out: reliable production services in *
 ### GitHub Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahdijafariii&show_icons=true&bg_color=060913&border_color=1e293b&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahdijafariii&layout=compact&bg_color=060913&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1" height="165" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahdijafariii&background=060913&border=1e293b&stroke=1e293b&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" alt="GitHub Streak" />
+  <img src="./assets/telemetry.svg" width="100%" alt="GitHub Telemetry — 567 contributions, 52-week heatmap, and public code footprint" />
 </p>
 
 ---

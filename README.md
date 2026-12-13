@@ -7,6 +7,7 @@ Hey — I'm **Mahdi Jafari**, a **Backend & AI Engineer** and Computer Engineeri
 I enjoy building systems from the backend out: reliable production services in **Go** and **.NET**, and end-to-end **AI pipelines** around **vLLM**, **AI Agents**, and **RAG** that run fast and stay resilient under real workloads.
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mahdi-jafari-91a23a306/"><img src="./assets/social/linkedin.svg" height="44" alt="LinkedIn Mahdi Jafari" /></a>
   <a href="https://t.me/mahdiijf"><img src="./assets/social/telegram.svg" height="44" alt="Telegram @mahdiijf" /></a>
   <a href="https://instagram.com/mahdii.jf"><img src="./assets/social/instagram.svg" height="44" alt="Instagram @mahdii.jf" /></a>
   <a href="mailto:mahdijm.bb@gmail.com"><img src="./assets/social/gmail.svg" height="44" alt="Gmail mahdijm.bb@gmail.com" /></a>

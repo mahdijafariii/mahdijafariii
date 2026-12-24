@@ -35,7 +35,7 @@
 
     <!-- Bottom Telemetry Bar -->
     <rect x="18" y="156" width="864" height="26" rx="6" fill="#0b1120" stroke="#1e293b"/>
-    <text x="36" y="173" class="mono" font-size="11" fill="#94a3b8">BASE: <tspan fill="#e2e8f0">University of Isfahan</tspan>   ·   REPOS: <tspan fill="#38bdf8">21</tspan>   ·   STARS: <tspan fill="#34d399">27</tspan>   ·   FOLLOWERS: <tspan fill="#a78bfa">16</tspan></text>
+    <text x="36" y="173" class="mono" font-size="11" fill="#94a3b8">BASE: <tspan fill="#e2e8f0">University of Isfahan</tspan>   ·   REPOS: <tspan fill="#38bdf8">21</tspan>   ·   STARS: <tspan fill="#34d399">27</tspan>   ·   FOLLOWERS: <tspan fill="#a78bfa">17</tspan></text>
   </g>
   <rect x="0.5" y="0.5" width="899" height="195" rx="14" fill="none" stroke="#1e293b"/>
 </svg>
